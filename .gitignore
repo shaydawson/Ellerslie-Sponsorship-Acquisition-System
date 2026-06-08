@@ -39,3 +39,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local database (contains leads, email passwords, settings — never publish)
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+
+# scraper temp files
+/tmp/
